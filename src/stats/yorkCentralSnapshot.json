@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-11-28T09:57:05.582Z",
+  "capturedAt": "2026-11-28T23:53:22.864Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1207,9 +1207,9 @@
       "id": "ycbhl-player-24197",
       "externalId": "24197",
       "displayName": "Dave Ametrano",
-      "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7288-goonsquad/24197-dave-ametrano",
       "primaryPosition": null,
+      "active": true,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/24197-dave-ametrano",
       "persisted": false
     },
     {
@@ -2826,6 +2826,16 @@
       "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25191",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "playerId": "ycbhl-player-25191",
+      "jerseyNumber": null,
+      "position": null,
+      "active": true,
+      "notes": "",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-24197",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "playerId": "ycbhl-player-24197",
       "jerseyNumber": null,
       "position": null,
       "active": true,
