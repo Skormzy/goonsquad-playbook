@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-11-28T23:53:22.864Z",
+  "capturedAt": "2026-11-29T22:33:49.222Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1378,9 +1378,9 @@
       "id": "ycbhl-player-96",
       "externalId": "96",
       "displayName": "Hamza Abdullahi",
-      "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7272-goonsquad/96-hamza-abdullahi",
       "primaryPosition": null,
+      "active": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/96-hamza-abdullahi",
       "persisted": false
     },
     {
@@ -2197,9 +2197,9 @@
       "id": "ycbhl-player-26079",
       "externalId": "26079",
       "displayName": "Pirasanth Kathirgamanathan",
-      "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7288-goonsquad/26079-pirasanth-kathirgamanathan",
-      "primaryPosition": "G",
+      "primaryPosition": null,
+      "active": true,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/26079-pirasanth-kathirgamanathan",
       "persisted": false
     },
     {
@@ -2305,9 +2305,9 @@
       "id": "ycbhl-player-26372",
       "externalId": "26372",
       "displayName": "Ryan Grant",
-      "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7288-goonsquad/26372-ryan-grant",
       "primaryPosition": null,
+      "active": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/26372-ryan-grant",
       "persisted": false
     },
     {
@@ -2359,9 +2359,9 @@
       "id": "ycbhl-player-26330",
       "externalId": "26330",
       "displayName": "Saif Jaffery",
-      "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7278-goonsquad/26330-saif-jaffery",
       "primaryPosition": null,
+      "active": true,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/26330-saif-jaffery",
       "persisted": false
     },
     {
@@ -2584,9 +2584,9 @@
       "id": "ycbhl-player-190",
       "externalId": "190",
       "displayName": "Tony Ilievski",
-      "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/6832-goonsquad/190-tony-ilievski",
-      "primaryPosition": "G",
+      "primaryPosition": null,
+      "active": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/190-tony-ilievski",
       "persisted": false
     },
     {
@@ -2701,9 +2701,9 @@
       "id": "ycbhl-player-25960",
       "externalId": "25960",
       "displayName": "Yusuf Sadozi",
-      "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7278-goonsquad/25960-yusuf-sadozi",
       "primaryPosition": null,
+      "active": true,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25960-yusuf-sadozi",
       "persisted": false
     },
     {
@@ -2763,6 +2763,16 @@
   ],
   "memberships": [
     {
+      "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-96",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-5",
+      "playerId": "ycbhl-player-96",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25138",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "playerId": "ycbhl-player-25138",
@@ -2793,9 +2803,29 @@
       "persisted": false
     },
     {
+      "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-26330",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-5",
+      "playerId": "ycbhl-player-26330",
+      "jerseyNumber": null,
+      "position": null,
+      "active": true,
+      "notes": "",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-26380",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "playerId": "ycbhl-player-26380",
+      "jerseyNumber": null,
+      "position": null,
+      "active": true,
+      "notes": "",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-26079",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-5",
+      "playerId": "ycbhl-player-26079",
       "jerseyNumber": null,
       "position": null,
       "active": true,
@@ -2853,6 +2883,26 @@
       "persisted": false
     },
     {
+      "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-26372",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "playerId": "ycbhl-player-26372",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-190",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "playerId": "ycbhl-player-190",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-26405",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "playerId": "ycbhl-player-26405",
@@ -2866,6 +2916,16 @@
       "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-25191",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "playerId": "ycbhl-player-25191",
+      "jerseyNumber": null,
+      "position": null,
+      "active": true,
+      "notes": "",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-4-ycbhl-player-25960",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "playerId": "ycbhl-player-25960",
       "jerseyNumber": null,
       "position": null,
       "active": true,
