@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-01T06:41:22.994Z",
+  "capturedAt": "2026-12-02T04:07:39.241Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1073,7 +1073,7 @@
       "externalId": "26298",
       "displayName": "Christian Comire",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26298-jesse-ashikawa",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26298-christian-comire",
       "primaryPosition": null,
       "persisted": false
     },
@@ -1405,9 +1405,9 @@
       "id": "ycbhl-player-25888",
       "externalId": "25888",
       "displayName": "Ilias Sippis",
-      "primaryPosition": null,
       "active": true,
       "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25888-ilias-sippis",
+      "primaryPosition": null,
       "persisted": false
     },
     {
@@ -161605,6 +161605,19 @@
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "rank": 2,
+      "teamName": "SCARBOROUGH STINGERS",
+      "teamExternalId": "7309",
+      "gamesPlayed": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 0,
+      "points": 2,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7309-scarborough-stingers"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "rank": 3,
       "teamName": "T-PARK",
       "teamExternalId": "7332",
       "gamesPlayed": 1,
@@ -161617,7 +161630,7 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
-      "rank": 3,
+      "rank": 4,
       "teamName": "ICE HOLES",
       "teamExternalId": "7311",
       "gamesPlayed": 1,
@@ -161627,19 +161640,6 @@
       "points": 0,
       "isGoonSquad": false,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7311-ice-holes"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
-      "rank": 4,
-      "teamName": "SCARBOROUGH STINGERS",
-      "teamExternalId": "7309",
-      "gamesPlayed": 0,
-      "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7309-scarborough-stingers"
     },
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
@@ -161659,9 +161659,9 @@
       "rank": 6,
       "teamName": "TORONTO HEAT",
       "teamExternalId": "7312",
-      "gamesPlayed": 0,
+      "gamesPlayed": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
       "points": 0,
       "isGoonSquad": false,
@@ -161696,6 +161696,32 @@
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 3,
+      "teamName": "SMASH BROS",
+      "teamExternalId": "7330",
+      "gamesPlayed": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 0,
+      "points": 2,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7330-smash-bros"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "rank": 4,
+      "teamName": "HOMENETMEN",
+      "teamExternalId": "7329",
+      "gamesPlayed": 1,
+      "wins": 0,
+      "losses": 1,
+      "ties": 0,
+      "points": 0,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7329-homenetmen"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "rank": 5,
       "teamName": "GOONSQUAD",
       "teamExternalId": "7324",
       "gamesPlayed": 1,
@@ -161708,7 +161734,7 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 4,
+      "rank": 6,
       "teamName": "VIPERZ",
       "teamExternalId": "7325",
       "gamesPlayed": 1,
@@ -161721,20 +161747,7 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 5,
-      "teamName": "HOMENETMEN",
-      "teamExternalId": "7329",
-      "gamesPlayed": 0,
-      "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7329-homenetmen"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 6,
+      "rank": 7,
       "teamName": "DONLANDS BHC",
       "teamExternalId": "7331",
       "gamesPlayed": 0,
@@ -161747,7 +161760,7 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 7,
+      "rank": 8,
       "teamName": "BOMB SQUAD",
       "teamExternalId": "7326",
       "gamesPlayed": 0,
@@ -161757,19 +161770,6 @@
       "points": 0,
       "isGoonSquad": false,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7326-bomb-squad"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 8,
-      "teamName": "SMASH BROS",
-      "teamExternalId": "7330",
-      "gamesPlayed": 0,
-      "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7330-smash-bros"
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
@@ -164482,6 +164482,21 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-24770",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25888-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25888",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
