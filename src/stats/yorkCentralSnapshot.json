@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-08T00:41:49.861Z",
+  "capturedAt": "2026-12-08T11:43:06.910Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1199,7 +1199,7 @@
       "externalId": "25103",
       "displayName": "Darryl Irwin",
       "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7278-goonsquad/25103-darryl-irwin",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25103-darryl-irwin",
       "primaryPosition": null,
       "persisted": false
     },
@@ -1748,7 +1748,7 @@
       "externalId": "25244",
       "displayName": "Lorry Brown",
       "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7278-goonsquad/25244-lorry-brown",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25244-lorry-brown",
       "primaryPosition": null,
       "persisted": false
     },
@@ -2027,7 +2027,7 @@
       "externalId": "26405",
       "displayName": "Mitchell Keen",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/26405-mitchell-keen",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26405-mitchell-keen",
       "primaryPosition": null,
       "persisted": false
     },
@@ -3180,6 +3180,16 @@
       "persisted": false
     },
     {
+      "id": "winter-2026-2027-mon-wed-ycbhl-player-25244",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "playerId": "ycbhl-player-25244",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-mon-wed-ycbhl-player-26298",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "playerId": "ycbhl-player-26298",
@@ -3217,6 +3227,26 @@
       "position": null,
       "active": true,
       "notes": "",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-ycbhl-player-25103",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "playerId": "ycbhl-player-25103",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-ycbhl-player-26405",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "playerId": "ycbhl-player-26405",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
       "persisted": false
     },
     {
@@ -9029,9 +9059,9 @@
       "opponent": "HOMENETMEN",
       "venue": "home",
       "location": "Scarborough - Stephen Leacock",
-      "status": "scheduled",
-      "goalsFor": null,
-      "goalsAgainst": null,
+      "status": "final",
+      "goalsFor": 1,
+      "goalsAgainst": 5,
       "overtime": false,
       "notes": "",
       "sourceUrl": "https://www.yorkcentralbhl.com/game/53485-goonsquad-homenetmen",
@@ -9178,7 +9208,7 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "scheduledAt": "2027-01-25T20:50:00",
-      "opponent": "HOMENETMEN",
+      "opponent": "REDS",
       "venue": "away",
       "location": "Scarborough - Stephen Leacock",
       "status": "scheduled",
@@ -9186,7 +9216,7 @@
       "goalsAgainst": null,
       "overtime": false,
       "notes": "",
-      "sourceUrl": "https://www.yorkcentralbhl.com/game/53522-homenetmen-goonsquad",
+      "sourceUrl": "https://www.yorkcentralbhl.com/game/53522-reds-goonsquad",
       "source": "league",
       "persisted": false,
       "verified": true
@@ -15349,6 +15379,21 @@
       "source": "league"
     },
     {
+      "gameId": "ycbhl-game-53485",
+      "shotsFor": 15,
+      "shotsAgainst": 27,
+      "powerPlayGoals": null,
+      "powerPlayOpportunities": null,
+      "penaltyKillGoalsAgainst": null,
+      "timesShorthanded": null,
+      "faceoffWins": null,
+      "faceoffAttempts": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "source": "league"
+    },
+    {
       "gameId": "ycbhl-game-53246",
       "shotsFor": 7,
       "shotsAgainst": 18,
@@ -21051,6 +21096,186 @@
       "id": "ycbhl-game-53558-ycbhl-player-25960-field",
       "gameId": "ycbhl-game-53558",
       "playerId": "ycbhl-player-25960",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-25875-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-25875",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-25473-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-25473",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-25244-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-25244",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-26298-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26298",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-26363-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26363",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-26372-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26372",
+      "gamesPlayed": 1,
+      "goals": 1,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-25103-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-25103",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-26405-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26405",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-26421-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26421",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-ycbhl-player-25888-field",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-25888",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -90083,6 +90308,21 @@
       "source": "league"
     },
     {
+      "id": "ycbhl-game-53485-ycbhl-player-26276-goalie",
+      "gameId": "ycbhl-game-53485",
+      "playerId": "ycbhl-player-26276",
+      "gamesPlayed": 1,
+      "wins": 0,
+      "losses": 1,
+      "ties": 0,
+      "goalsAgainst": 5,
+      "shotsAgainst": 27,
+      "saves": 22,
+      "shutouts": 0,
+      "minutesPlayed": 30,
+      "source": "league"
+    },
+    {
       "id": "ycbhl-game-53246-ycbhl-player-25734-goalie",
       "gameId": "ycbhl-game-53246",
       "playerId": "ycbhl-player-25734",
@@ -96032,6 +96272,135 @@
         "score": [
           12,
           0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-1-893-2",
+      "gameId": "ycbhl-game-53485",
+      "period": 1,
+      "clockSeconds": 893,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Carlo Moushikh",
+        "assists": [
+          "Brandon Dean"
+        ],
+        "strength": "ESG",
+        "score": [
+          0,
+          1
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-2-195-5",
+      "gameId": "ycbhl-game-53485",
+      "period": 2,
+      "clockSeconds": 195,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Carlo Moushikh",
+        "assists": [],
+        "strength": "ESG",
+        "score": [
+          0,
+          2
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-2-362-6",
+      "gameId": "ycbhl-game-53485",
+      "period": 2,
+      "clockSeconds": 362,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Sascha Safarian",
+        "assists": [
+          "Vartan Kargotsian",
+          "Greg Maissian"
+        ],
+        "strength": "ESG",
+        "score": [
+          0,
+          3
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-2-564-7",
+      "gameId": "ycbhl-game-53485",
+      "period": 2,
+      "clockSeconds": 564,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Carlo Moushikh",
+        "assists": [
+          "Brandon Dean"
+        ],
+        "strength": "ESG",
+        "score": [
+          0,
+          4
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-2-739-8",
+      "gameId": "ycbhl-game-53485",
+      "period": 2,
+      "clockSeconds": 739,
+      "eventType": "goal",
+      "teamSide": "us",
+      "primaryPlayerId": "ycbhl-player-26372",
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Ryan Grant",
+        "assists": [],
+        "strength": "ESG",
+        "score": [
+          1,
+          4
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53485-goal-2-780-9",
+      "gameId": "ycbhl-game-53485",
+      "period": 2,
+      "clockSeconds": 780,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Brandon Dean",
+        "assists": [
+          "Carlo Moushikh"
+        ],
+        "strength": "ESG",
+        "score": [
+          1,
+          5
         ]
       },
       "source": "league"
@@ -162342,9 +162711,9 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
       "points": 0,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7324-goonsquad"
@@ -162718,6 +163087,19 @@
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 1,
+      "teamName": "GONGSHOW",
+      "teamExternalId": "7327",
+      "gamesPlayed": 2,
+      "wins": 2,
+      "losses": 0,
+      "ties": 0,
+      "points": 4,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7327-gongshow"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "rank": 2,
       "teamName": "DANFORTH KNIGHTS EYM",
       "teamExternalId": "7328",
       "gamesPlayed": 1,
@@ -162727,19 +163109,6 @@
       "points": 2,
       "isGoonSquad": false,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7328-danforth-knights-eym"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 2,
-      "teamName": "GONGSHOW",
-      "teamExternalId": "7327",
-      "gamesPlayed": 1,
-      "wins": 1,
-      "losses": 0,
-      "ties": 0,
-      "points": 2,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7327-gongshow"
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
@@ -162757,11 +163126,37 @@
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 4,
+      "teamName": "VIPERZ",
+      "teamExternalId": "7325",
+      "gamesPlayed": 2,
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "points": 2,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7325-viperz"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "rank": 5,
+      "teamName": "HOMENETMEN",
+      "teamExternalId": "7329",
+      "gamesPlayed": 2,
+      "wins": 1,
+      "losses": 1,
+      "ties": 0,
+      "points": 2,
+      "isGoonSquad": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7329-homenetmen"
+    },
+    {
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "rank": 6,
       "teamName": "DONLANDS BHC",
       "teamExternalId": "7331",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 1,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
       "points": 2,
       "isGoonSquad": false,
@@ -162769,7 +163164,7 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 5,
+      "rank": 7,
       "teamName": "BOMB SQUAD",
       "teamExternalId": "7326",
       "gamesPlayed": 1,
@@ -162782,25 +163177,12 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 6,
-      "teamName": "HOMENETMEN",
-      "teamExternalId": "7329",
-      "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "points": 0,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7329-homenetmen"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 7,
+      "rank": 8,
       "teamName": "GOONSQUAD",
       "teamExternalId": "7324",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
       "points": 0,
       "isGoonSquad": true,
@@ -162808,25 +163190,12 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "rank": 8,
-      "teamName": "VIPERZ",
-      "teamExternalId": "7325",
-      "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 1,
-      "ties": 0,
-      "points": 0,
-      "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7325-viperz"
-    },
-    {
-      "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 9,
       "teamName": "REDS",
       "teamExternalId": "7333",
-      "gamesPlayed": 0,
+      "gamesPlayed": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
       "points": 0,
       "isGoonSquad": false,
@@ -165556,11 +165925,26 @@
       "source": "league"
     },
     {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26372-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-26372",
+      "gamesPlayed": 2,
+      "goals": 1,
+      "assists": 1,
+      "points": 2,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
       "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25473-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-25473",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "goals": 1,
       "assists": 0,
       "points": 1,
@@ -165575,7 +165959,7 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-26298",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "goals": 0,
       "assists": 1,
       "points": 1,
@@ -165586,14 +165970,44 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26372-field",
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25888-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
-      "playerId": "ycbhl-player-26372",
-      "gamesPlayed": 1,
+      "playerId": "ycbhl-player-25888",
+      "gamesPlayed": 2,
       "goals": 0,
-      "assists": 1,
-      "points": 1,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26363-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-26363",
+      "gamesPlayed": 2,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26421-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-26421",
+      "gamesPlayed": 2,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
       "penaltyMinutes": 0,
       "powerPlayGoals": 0,
       "shortHandedGoals": 0,
@@ -165631,10 +166045,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25888-field",
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25244-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
-      "playerId": "ycbhl-player-25888",
+      "playerId": "ycbhl-player-25244",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -165646,10 +166060,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26363-field",
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26405-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
-      "playerId": "ycbhl-player-26363",
+      "playerId": "ycbhl-player-26405",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -165676,10 +166090,25 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26421-field",
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25875-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
-      "playerId": "ycbhl-player-26421",
+      "playerId": "ycbhl-player-25875",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25103-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25103",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -180472,16 +180901,16 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-26276",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
       "shutouts": 0,
-      "shotsAgainst": 27,
-      "goalsAgainst": 7,
-      "minutesPlayed": 30,
-      "goalsAgainstAverage": 7,
-      "savePercentage": 0.741,
+      "shotsAgainst": 54,
+      "goalsAgainst": 12,
+      "minutesPlayed": 60,
+      "goalsAgainstAverage": 6,
+      "savePercentage": 0.778,
       "goals": 0,
       "assists": 0,
       "penaltyMinutes": 0,
@@ -182469,8 +182898,8 @@
     }
   ],
   "detailImport": {
-    "requestedGames": 325,
-    "importedGames": 325,
+    "requestedGames": 326,
+    "importedGames": 326,
     "errors": []
   }
 }
