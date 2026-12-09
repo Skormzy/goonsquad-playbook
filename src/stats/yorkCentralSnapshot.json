@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-08T11:43:06.910Z",
+  "capturedAt": "2026-12-09T07:50:06.381Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -162957,28 +162957,28 @@
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "rank": 1,
-      "teamName": "OG VIPERZ",
-      "teamExternalId": "7305",
-      "gamesPlayed": 2,
-      "wins": 1,
-      "losses": 0,
-      "ties": 1,
-      "points": 3,
+      "teamName": "BLAZERS",
+      "teamExternalId": "7334",
+      "gamesPlayed": 3,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "points": 4,
       "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7305-og-viperz"
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7334-blazers"
     },
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "rank": 2,
-      "teamName": "BLAZERS",
-      "teamExternalId": "7334",
-      "gamesPlayed": 2,
+      "teamName": "OG VIPERZ",
+      "teamExternalId": "7305",
+      "gamesPlayed": 3,
       "wins": 1,
       "losses": 1,
-      "ties": 0,
-      "points": 2,
+      "ties": 1,
+      "points": 3,
       "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7334-blazers"
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7305-og-viperz"
     },
     {
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
