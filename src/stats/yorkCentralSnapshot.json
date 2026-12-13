@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-11T21:45:54.353Z",
+  "capturedAt": "2026-12-13T19:24:03.781Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -165730,6 +165730,21 @@
       "source": "league"
     },
     {
+      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25960-field",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25960",
+      "gamesPlayed": 2,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
       "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-24197-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "stage": "regular",
@@ -165790,15 +165805,30 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25960-field",
+      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25191-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "stage": "regular",
-      "playerId": "ycbhl-player-25960",
+      "playerId": "ycbhl-player-25191",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
       "points": 0,
       "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25997-field",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25997",
+      "gamesPlayed": 2,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 10,
       "powerPlayGoals": 0,
       "shortHandedGoals": 0,
       "emptyNetGoals": 0,
@@ -165835,36 +165865,6 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25191-field",
-      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
-      "stage": "regular",
-      "playerId": "ycbhl-player-25191",
-      "gamesPlayed": 2,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "penaltyMinutes": 0,
-      "powerPlayGoals": 0,
-      "shortHandedGoals": 0,
-      "emptyNetGoals": 0,
-      "source": "league"
-    },
-    {
-      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25997-field",
-      "seasonTeamId": "winter-2026-2027-sunday-tier-4",
-      "stage": "regular",
-      "playerId": "ycbhl-player-25997",
-      "gamesPlayed": 2,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "penaltyMinutes": 10,
-      "powerPlayGoals": 0,
-      "shortHandedGoals": 0,
-      "emptyNetGoals": 0,
-      "source": "league"
-    },
-    {
       "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-96-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "stage": "regular",
@@ -165895,10 +165895,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25875-field",
+      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25731-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "stage": "regular",
-      "playerId": "ycbhl-player-25875",
+      "playerId": "ycbhl-player-25731",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -165910,10 +165910,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25731-field",
+      "id": "winter-2026-2027-sunday-tier-4-regular-ycbhl-player-25875-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-4",
       "stage": "regular",
-      "playerId": "ycbhl-player-25731",
+      "playerId": "ycbhl-player-25875",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
