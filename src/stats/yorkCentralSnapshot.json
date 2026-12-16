@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-16T14:03:10.607Z",
+  "capturedAt": "2026-12-16T22:16:45.677Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -812,7 +812,7 @@
       "externalId": "26086",
       "displayName": "Andrew Harlow",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/26086-andrew-harlow",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/26086-andrew-harlow",
       "primaryPosition": null,
       "persisted": false
     },
@@ -884,7 +884,7 @@
       "externalId": "24770",
       "displayName": "Anthony Munna",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/24770-anthony-munna",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/24770-anthony-munna",
       "primaryPosition": null,
       "persisted": false
     },
@@ -1001,7 +1001,7 @@
       "externalId": "25191",
       "displayName": "Brendan Rotz",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/25191-mathew-grenier",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25191-brendan-rotz",
       "primaryPosition": null,
       "persisted": false
     },
@@ -1487,7 +1487,7 @@
       "externalId": "25892",
       "displayName": "Jason Huang",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/25892-jason-huang",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25892-jason-huang",
       "primaryPosition": null,
       "persisted": false
     },
@@ -2360,7 +2360,7 @@
       "externalId": "26372",
       "displayName": "Ryan Grant",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/26372-ryan-grant",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26372-ryan-grant",
       "primaryPosition": null,
       "persisted": false
     },
@@ -2549,7 +2549,7 @@
       "externalId": "26276",
       "displayName": "Steven Deeck",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/26276-steven-deeck",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26276-steven-deeck",
       "primaryPosition": "G",
       "persisted": false
     },
