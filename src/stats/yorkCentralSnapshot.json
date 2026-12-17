@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-17T02:41:42.449Z",
+  "capturedAt": "2026-12-17T09:24:49.019Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -9233,9 +9233,9 @@
       "opponent": "BOMB SQUAD",
       "venue": "away",
       "location": "Scarborough - Stephen Leacock",
-      "status": "scheduled",
-      "goalsFor": null,
-      "goalsAgainst": null,
+      "status": "final",
+      "goalsFor": 0,
+      "goalsAgainst": 12,
       "overtime": false,
       "notes": "",
       "sourceUrl": "https://www.yorkcentralbhl.com/game/53494-bomb-squad-goonsquad",
@@ -15577,6 +15577,21 @@
     {
       "gameId": "ycbhl-game-53563",
       "shotsFor": 17,
+      "shotsAgainst": 22,
+      "powerPlayGoals": null,
+      "powerPlayOpportunities": null,
+      "penaltyKillGoalsAgainst": null,
+      "timesShorthanded": null,
+      "faceoffWins": null,
+      "faceoffAttempts": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "source": "league"
+    },
+    {
+      "gameId": "ycbhl-game-53494",
+      "shotsFor": 12,
       "shotsAgainst": 22,
       "powerPlayGoals": null,
       "powerPlayOpportunities": null,
@@ -22105,6 +22120,132 @@
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 1,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-25875-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-25875",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-26298-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-26298",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-26446-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-26446",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-26372-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-26372",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-26421-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-26421",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-25997-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-25997",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "shots": null,
+      "penaltyMinutes": 0,
+      "plusMinus": null,
+      "blocks": null,
+      "takeaways": null,
+      "turnovers": null,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-ycbhl-player-25888-field",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-25888",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
       "shots": null,
       "penaltyMinutes": 0,
       "plusMinus": null,
@@ -91194,6 +91335,21 @@
       "source": "league"
     },
     {
+      "id": "ycbhl-game-53494-ycbhl-player-474-goalie",
+      "gameId": "ycbhl-game-53494",
+      "playerId": "ycbhl-player-474",
+      "gamesPlayed": 1,
+      "wins": 0,
+      "losses": 1,
+      "ties": 0,
+      "goalsAgainst": 12,
+      "shotsAgainst": 22,
+      "saves": 10,
+      "shutouts": 0,
+      "minutesPlayed": 30,
+      "source": "league"
+    },
+    {
       "id": "ycbhl-game-53246-ycbhl-player-25734-goalie",
       "gameId": "ycbhl-game-53246",
       "playerId": "ycbhl-player-25734",
@@ -97983,6 +98139,282 @@
         "player": "Isam Quayyum",
         "minutes": 2,
         "penalty": "Too Many Players"
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-1-267-2",
+      "gameId": "ycbhl-game-53494",
+      "period": 1,
+      "clockSeconds": 267,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Trenten White",
+        "assists": [
+          "Jordan Bifolchi",
+          "Taso Agelopoulos"
+        ],
+        "strength": "ESG",
+        "score": [
+          1,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-1-395-3",
+      "gameId": "ycbhl-game-53494",
+      "period": 1,
+      "clockSeconds": 395,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Peter Grafos",
+        "assists": [
+          "James Mitskos",
+          "Ryan Stevenson"
+        ],
+        "strength": "ESG",
+        "score": [
+          2,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-1-500-4",
+      "gameId": "ycbhl-game-53494",
+      "period": 1,
+      "clockSeconds": 500,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Ryan Stevenson",
+        "assists": [
+          "Jordan Bifolchi",
+          "Taylor Brown"
+        ],
+        "strength": "ESG",
+        "score": [
+          3,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-133-7",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 133,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Brendan Rotz",
+        "assists": [
+          "James Mitskos",
+          "Jordan Bifolchi"
+        ],
+        "strength": "ESG",
+        "score": [
+          4,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-225-8",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 225,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Trenten White",
+        "assists": [
+          "Derrick Gonyea",
+          "Taso Agelopoulos"
+        ],
+        "strength": "ESG",
+        "score": [
+          5,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-243-9",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 243,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Trenten White",
+        "assists": [
+          "Derrick Gonyea",
+          "Chris Grafos"
+        ],
+        "strength": "ESG",
+        "score": [
+          6,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-287-10",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 287,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Chris Grafos",
+        "assists": [
+          "Peter Grafos",
+          "James Mitskos"
+        ],
+        "strength": "ESG",
+        "score": [
+          7,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-335-11",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 335,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Jordan Bifolchi",
+        "assists": [
+          "Ryan Stevenson",
+          "James Mitskos"
+        ],
+        "strength": "ESG",
+        "score": [
+          8,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-2-349-12",
+      "gameId": "ycbhl-game-53494",
+      "period": 2,
+      "clockSeconds": 349,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "James Mitskos",
+        "assists": [
+          "Ryan Stevenson",
+          "Jordan Bifolchi"
+        ],
+        "strength": "ESG",
+        "score": [
+          9,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-3-79-15",
+      "gameId": "ycbhl-game-53494",
+      "period": 3,
+      "clockSeconds": 79,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Trenten White",
+        "assists": [
+          "Derrick Gonyea",
+          "Taso Agelopoulos"
+        ],
+        "strength": "ESG",
+        "score": [
+          10,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-3-361-16",
+      "gameId": "ycbhl-game-53494",
+      "period": 3,
+      "clockSeconds": 361,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Peter Grafos",
+        "assists": [
+          "Jordan Bifolchi",
+          "James Mitskos"
+        ],
+        "strength": "ESG",
+        "score": [
+          11,
+          0
+        ]
+      },
+      "source": "league"
+    },
+    {
+      "id": "ycbhl-game-53494-goal-3-489-17",
+      "gameId": "ycbhl-game-53494",
+      "period": 3,
+      "clockSeconds": 489,
+      "eventType": "goal",
+      "teamSide": "opponent",
+      "primaryPlayerId": null,
+      "secondaryPlayerId": null,
+      "detail": {
+        "scorer": "Derrick Gonyea",
+        "assists": [
+          "Brendan Rotz",
+          "James Mitskos"
+        ],
+        "strength": "ESG",
+        "score": [
+          12,
+          0
+        ]
       },
       "source": "league"
     },
@@ -164292,9 +164724,9 @@
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
-      "gamesPlayed": 3,
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
       "points": 0,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7324-goonsquad"
@@ -164748,11 +165180,11 @@
       "rank": 7,
       "teamName": "BOMB SQUAD",
       "teamExternalId": "7326",
-      "gamesPlayed": 2,
-      "wins": 0,
+      "gamesPlayed": 3,
+      "wins": 1,
       "losses": 2,
       "ties": 0,
-      "points": 0,
+      "points": 2,
       "isGoonSquad": false,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7326-bomb-squad"
     },
@@ -164774,9 +165206,9 @@
       "rank": 9,
       "teamName": "GOONSQUAD",
       "teamExternalId": "7324",
-      "gamesPlayed": 3,
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
       "points": 0,
       "isGoonSquad": true,
@@ -167266,10 +167698,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26390",
+      "playerId": "ycbhl-player-26372",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
@@ -167281,10 +167713,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26372",
+      "playerId": "ycbhl-player-26390",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
@@ -167761,6 +168193,21 @@
       "source": "league"
     },
     {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25997-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25997",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
       "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25837-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
@@ -167780,21 +168227,6 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-26442",
-      "gamesPlayed": 1,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "penaltyMinutes": 0,
-      "powerPlayGoals": 0,
-      "shortHandedGoals": 0,
-      "emptyNetGoals": 0,
-      "source": "league"
-    },
-    {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25997-field",
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "stage": "regular",
-      "playerId": "ycbhl-player-25997",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
@@ -182644,14 +183076,14 @@
       "playerId": "ycbhl-player-474",
       "gamesPlayed": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
       "shutouts": 0,
-      "shotsAgainst": 0,
-      "goalsAgainst": 0,
-      "minutesPlayed": 0,
-      "goalsAgainstAverage": 0,
-      "savePercentage": 0,
+      "shotsAgainst": 22,
+      "goalsAgainst": 12,
+      "minutesPlayed": 30,
+      "goalsAgainstAverage": 12,
+      "savePercentage": 0.455,
       "goals": 0,
       "assists": 0,
       "penaltyMinutes": 0,
@@ -184639,8 +185071,8 @@
     }
   ],
   "detailImport": {
-    "requestedGames": 330,
-    "importedGames": 330,
+    "requestedGames": 331,
+    "importedGames": 331,
     "errors": []
   }
 }
