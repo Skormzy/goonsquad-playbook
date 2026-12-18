@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-18T10:59:24.140Z",
+  "capturedAt": "2026-12-18T16:42:25.670Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -167698,10 +167698,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26372",
+      "playerId": "ycbhl-player-26390",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
@@ -167713,10 +167713,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26390",
+      "playerId": "ycbhl-player-26372",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
