@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-20T19:29:04.342Z",
+  "capturedAt": "2026-12-20T22:43:58.410Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -856,9 +856,9 @@
       "id": "ycbhl-player-25970",
       "externalId": "25970",
       "displayName": "Angelo Drakos",
+      "primaryPosition": null,
       "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7288-goonsquad/25970-angelo-drakos",
-      "primaryPosition": "G",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/25970-angelo-drakos",
       "persisted": false
     },
     {
@@ -2302,6 +2302,15 @@
       "persisted": false
     },
     {
+      "id": "ycbhl-player-25977",
+      "externalId": "25977",
+      "displayName": "Richard Stamper",
+      "primaryPosition": null,
+      "active": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7307-goonsquad/25977-richard-stamper",
+      "persisted": false
+    },
+    {
       "id": "ycbhl-player-320",
       "externalId": "320",
       "displayName": "Robert Cowie",
@@ -2856,6 +2865,16 @@
       "persisted": false
     },
     {
+      "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25970",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-5",
+      "playerId": "ycbhl-player-25970",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25138",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "playerId": "ycbhl-player-25138",
@@ -3009,6 +3028,16 @@
       "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25960",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "playerId": "ycbhl-player-25960",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-sunday-tier-5-ycbhl-player-25977",
+      "seasonTeamId": "winter-2026-2027-sunday-tier-5",
+      "playerId": "ycbhl-player-25977",
       "jerseyNumber": null,
       "position": null,
       "active": false,
@@ -165024,11 +165053,11 @@
       "rank": 1,
       "teamName": "SCARBOROUGH STINGERS",
       "teamExternalId": "7309",
-      "gamesPlayed": 3,
-      "wins": 3,
+      "gamesPlayed": 4,
+      "wins": 4,
       "losses": 0,
       "ties": 0,
-      "points": 6,
+      "points": 8,
       "isGoonSquad": false,
       "sourceUrl": "https://www.yorkcentralbhl.com/team/7309-scarborough-stingers"
     },
@@ -165050,9 +165079,9 @@
       "rank": 3,
       "teamName": "T-PARK",
       "teamExternalId": "7332",
-      "gamesPlayed": 3,
+      "gamesPlayed": 4,
       "wins": 2,
-      "losses": 0,
+      "losses": 1,
       "ties": 1,
       "points": 5,
       "isGoonSquad": false,
@@ -167698,10 +167727,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26372",
+      "playerId": "ycbhl-player-26390",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
@@ -167713,10 +167742,10 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26390-field",
+      "id": "winter-2026-2027-sunday-tier-5-regular-ycbhl-player-26372-field",
       "seasonTeamId": "winter-2026-2027-sunday-tier-5",
       "stage": "regular",
-      "playerId": "ycbhl-player-26390",
+      "playerId": "ycbhl-player-26372",
       "gamesPlayed": 2,
       "goals": 0,
       "assists": 0,
