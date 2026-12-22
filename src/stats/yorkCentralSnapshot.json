@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-22T07:50:39.969Z",
+  "capturedAt": "2026-12-22T15:39:08.676Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1199,7 +1199,7 @@
       "externalId": "25103",
       "displayName": "Darryl Irwin",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25103-aiden-anderson",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25103-darryl-irwin",
       "primaryPosition": null,
       "persisted": false
     },
@@ -1550,7 +1550,7 @@
       "externalId": "25473",
       "displayName": "Jesse Ashikawa",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25473-mario-linares-perez",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25473-jesse-ashikawa",
       "primaryPosition": null,
       "persisted": false
     },
