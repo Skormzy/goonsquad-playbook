@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-28T08:48:01.723Z",
+  "capturedAt": "2026-12-28T19:52:54.250Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1019,7 +1019,7 @@
       "externalId": "25191",
       "displayName": "Brendan Rotz",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25191-ahmad-chhapra",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25191-brendan-rotz",
       "primaryPosition": null,
       "persisted": false
     },
@@ -2792,7 +2792,7 @@
       "externalId": "25997",
       "displayName": "Waseh Siddiqi",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/25997-waseh-siddiqi",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25997-waseh-siddiqi",
       "primaryPosition": null,
       "persisted": false
     },
