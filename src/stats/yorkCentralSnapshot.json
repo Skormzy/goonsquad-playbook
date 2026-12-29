@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-29T02:50:59.529Z",
+  "capturedAt": "2026-12-29T10:36:22.435Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -167636,28 +167636,28 @@
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 2,
-      "teamName": "GONGSHOW",
-      "teamExternalId": "7327",
+      "teamName": "DANFORTH KNIGHTS EYM",
+      "teamExternalId": "7328",
       "gamesPlayed": 5,
       "wins": 4,
       "losses": 1,
       "ties": 0,
       "points": 8,
       "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7327-gongshow"
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7328-danforth-knights-eym"
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "rank": 3,
-      "teamName": "DANFORTH KNIGHTS EYM",
-      "teamExternalId": "7328",
-      "gamesPlayed": 4,
-      "wins": 3,
-      "losses": 1,
+      "teamName": "GONGSHOW",
+      "teamExternalId": "7327",
+      "gamesPlayed": 6,
+      "wins": 4,
+      "losses": 2,
       "ties": 0,
-      "points": 6,
+      "points": 8,
       "isGoonSquad": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/team/7328-danforth-knights-eym"
+      "sourceUrl": "https://www.yorkcentralbhl.com/team/7327-gongshow"
     },
     {
       "seasonTeamId": "winter-2026-2027-mon-wed",
