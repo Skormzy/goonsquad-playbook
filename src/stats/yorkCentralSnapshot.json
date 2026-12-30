@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-30T00:15:34.767Z",
+  "capturedAt": "2026-12-30T21:37:06.529Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1792,7 +1792,7 @@
       "id": "ycbhl-player-25244",
       "externalId": "25244",
       "displayName": "Lorry Brown",
-      "active": false,
+      "active": true,
       "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25244-lorry-brown",
       "primaryPosition": null,
       "persisted": false
@@ -3414,8 +3414,8 @@
       "playerId": "ycbhl-player-25244",
       "jerseyNumber": null,
       "position": null,
-      "active": false,
-      "notes": "EP",
+      "active": true,
+      "notes": "",
       "persisted": false
     },
     {
