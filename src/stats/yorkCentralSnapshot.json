@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-31T09:45:26.477Z",
+  "capturedAt": "2026-12-31T17:45:28.226Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -1478,7 +1478,7 @@
       "externalId": "26061",
       "displayName": "Jarratt Daoust",
       "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26061-ryan-grant",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26061-jarratt-daoust",
       "primaryPosition": null,
       "persisted": false
     },
@@ -2513,7 +2513,7 @@
       "externalId": "25137",
       "displayName": "Scott Bockner",
       "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25137-mitchell-keen",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25137-scott-bockner",
       "primaryPosition": null,
       "persisted": false
     },
