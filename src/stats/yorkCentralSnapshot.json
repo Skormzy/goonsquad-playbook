@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2026-12-30T21:37:06.529Z",
+  "capturedAt": "2026-12-31T02:18:20.767Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -757,9 +757,9 @@
       "id": "ycbhl-player-25805",
       "externalId": "25805",
       "displayName": "Allan Debono",
-      "active": false,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7272-goonsquad/25805-allan-debono",
       "primaryPosition": null,
+      "active": false,
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/25805-allan-debono",
       "persisted": false
     },
     {
@@ -821,7 +821,7 @@
       "externalId": "26086",
       "displayName": "Andrew Harlow",
       "active": true,
-      "sourceUrl": "https://www.yorkcentralbhl.com/player/7313-goonsquad/26086-andrew-harlow",
+      "sourceUrl": "https://www.yorkcentralbhl.com/player/7324-goonsquad/26086-andrew-harlow",
       "primaryPosition": null,
       "persisted": false
     },
@@ -3449,6 +3449,16 @@
       "persisted": false
     },
     {
+      "id": "winter-2026-2027-mon-wed-ycbhl-player-25805",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "playerId": "ycbhl-player-25805",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
       "id": "winter-2026-2027-mon-wed-ycbhl-player-26276",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "playerId": "ycbhl-player-26276",
@@ -3492,6 +3502,16 @@
       "id": "winter-2026-2027-mon-wed-ycbhl-player-24633",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "playerId": "ycbhl-player-24633",
+      "jerseyNumber": null,
+      "position": null,
+      "active": false,
+      "notes": "EP",
+      "persisted": false
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-ycbhl-player-26086",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "playerId": "ycbhl-player-26086",
       "jerseyNumber": null,
       "position": null,
       "active": false,
