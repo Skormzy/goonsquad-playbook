@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2027-01-01T20:19:36.511Z",
+  "capturedAt": "2027-01-02T01:28:38.212Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -171173,21 +171173,6 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25805-field",
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "stage": "regular",
-      "playerId": "ycbhl-player-25805",
-      "gamesPlayed": 1,
-      "goals": 1,
-      "assists": 0,
-      "points": 1,
-      "penaltyMinutes": 0,
-      "powerPlayGoals": 0,
-      "shortHandedGoals": 0,
-      "emptyNetGoals": 0,
-      "source": "league"
-    },
-    {
       "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26406-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
@@ -171197,6 +171182,21 @@
       "assists": 0,
       "points": 1,
       "penaltyMinutes": 6,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25805-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-25805",
+      "gamesPlayed": 1,
+      "goals": 1,
+      "assists": 0,
+      "points": 1,
+      "penaltyMinutes": 0,
       "powerPlayGoals": 0,
       "shortHandedGoals": 0,
       "emptyNetGoals": 0,
@@ -171323,21 +171323,6 @@
       "source": "league"
     },
     {
-      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26086-field",
-      "seasonTeamId": "winter-2026-2027-mon-wed",
-      "stage": "regular",
-      "playerId": "ycbhl-player-26086",
-      "gamesPlayed": 1,
-      "goals": 0,
-      "assists": 0,
-      "points": 0,
-      "penaltyMinutes": 0,
-      "powerPlayGoals": 0,
-      "shortHandedGoals": 0,
-      "emptyNetGoals": 0,
-      "source": "league"
-    },
-    {
       "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-25837-field",
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
@@ -171387,6 +171372,21 @@
       "seasonTeamId": "winter-2026-2027-mon-wed",
       "stage": "regular",
       "playerId": "ycbhl-player-26132",
+      "gamesPlayed": 1,
+      "goals": 0,
+      "assists": 0,
+      "points": 0,
+      "penaltyMinutes": 0,
+      "powerPlayGoals": 0,
+      "shortHandedGoals": 0,
+      "emptyNetGoals": 0,
+      "source": "league"
+    },
+    {
+      "id": "winter-2026-2027-mon-wed-regular-ycbhl-player-26086-field",
+      "seasonTeamId": "winter-2026-2027-mon-wed",
+      "stage": "regular",
+      "playerId": "ycbhl-player-26086",
       "gamesPlayed": 1,
       "goals": 0,
       "assists": 0,
