@@ -3,7 +3,7 @@
   "sourceKey": "york-central",
   "sourceName": "York Central Ball Hockey League",
   "sourceUrl": "https://www.yorkcentralbhl.com/team/7250-goonsquad",
-  "capturedAt": "2027-01-02T01:28:38.212Z",
+  "capturedAt": "2027-01-02T20:36:11.807Z",
   "seasons": [
     {
       "id": "winter-2026-2027",
@@ -9137,7 +9137,7 @@
       "goalsFor": null,
       "goalsAgainst": null,
       "overtime": false,
-      "notes": "",
+      "notes": "League status: POST",
       "sourceUrl": "https://www.yorkcentralbhl.com/game/53569-bloodhounds-goonsquad",
       "source": "league",
       "persisted": false,
@@ -9308,7 +9308,7 @@
       "goalsFor": null,
       "goalsAgainst": null,
       "overtime": false,
-      "notes": "",
+      "notes": "League status: POST",
       "sourceUrl": "https://www.yorkcentralbhl.com/game/53543-goonsquad-viperz",
       "source": "league",
       "persisted": false,
